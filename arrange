@@ -1,0 +1,57 @@
+#!/bin/bash
+for fileD in files/*
+do
+    if [[ $fileD == files/[aA]* ]]; then
+        mv "$fileD" a/
+    elif [[ $fileD == files/[bB]* ]]; then
+        mv "$fileD" b/
+    elif [[ $fileD == files/[cC]* ]]; then
+        mv "$fileD" c/
+    elif [[ $fileD == files/[dD]* ]]; then
+        mv "$fileD" d/
+    elif [[ $fileD == files/[eE]* ]]; then
+        mv "$fileD" e/
+    elif [[ $fileD == files/[fF]* ]]; then
+        mv "$fileD" f/   
+    elif [[ $fileD == files/[gG]* ]]; then
+        mv "$fileD" g/
+    elif [[ $fileD == files/[hH]* ]]; then
+        mv "$fileD" h/
+    elif [[ $fileD == files/[iI]* ]]; then
+        mv "$fileD" i/
+    elif [[ $fileD == files/[jJ]* ]]; then
+        mv "$fileD" j/
+    elif [[ $fileD == files/[kK]* ]]; then
+        mv "$fileD" k/
+    elif [[ $fileD == files/[lL]* ]]; then
+        mv "$fileD" l/
+    elif [[ $fileD == files/[mM]* ]]; then
+        mv "$fileD" m/
+    elif [[ $fileD == files/[nN]* ]]; then
+        mv "$fileD" n/
+    elif [[ $fileD == files/[oO]* ]]; then
+        mv "$fileD" o/
+    elif [[ $fileD == files/[pP]* ]]; then
+        mv "$fileD" p/
+    elif [[ $fileD == files/[qQ]* ]]; then
+        mv "$fileD" q/
+    elif [[ $fileD == files/[rR]* ]]; then
+        mv "$fileD" r/
+    elif [[ $fileD == files/[sS]* ]]; then
+        mv "$fileD" s/
+    elif [[ $fileD == files/[tT]* ]]; then
+        mv "$fileD" t/
+    elif [[ $fileD == files/[uU]* ]]; then
+        mv "$fileD" u/
+    elif [[ $fileD == files/[vV]* ]]; then
+        mv "$fileD" v/
+    elif [[ $fileD == files/[wW]* ]]; then
+        mv "$fileD" w/
+    elif [[ $fileD == files/[xX]* ]]; then
+        mv "$fileD" x/
+    elif [[ $fileD == files/[yY]* ]]; then
+        mv "$fileD" y/
+    elif [[ $fileD == files/[zZ]* ]]; then
+        mv "$fileD" z/
+    fi
+done       
